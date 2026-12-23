@@ -4,6 +4,18 @@
 
 The figure is a newly created **synthetic 2-D schematic**. It is not a patient image, a recovered experiment result, or a claim that any registration method was successfully implemented. A translation is used to illustrate spatial alignment, while variant branches and missing connections remain mismatched.
 
+## Interactive 3D viewer
+
+[Standalone HTML viewer](viewer/index.html) — download the raw HTML file and open it in a modern browser. GitHub's README does not execute interactive HTML/JavaScript.
+
+Alternatively, from a local clone:
+
+```bash
+python -m http.server 8000 --directory registration/viewer
+````
+
+Open http://localhost:8000 in your browser. Both canvases use the same 3D camera; drag to rotate, scroll to zoom, or select a preset. Toggle atlas and patient layers, adjust opacity, and move the alignment slider to see an illustrative rigid correction. The underlying coordinates are synthetic and no registration algorithm is executed.
+
 ## Research context
 
 - 3-D cerebrovascular skeletonization and an attempted atlas-based alignment were performed during undergraduate research.

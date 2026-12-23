@@ -2,17 +2,21 @@
 
 **Medical Imaging · Segmentation · Image Registration · Cerebrovascular Analysis**
 
-**Research Period:** 5 months of undergraduate research (2026)  
+**Research Period:** March–September 2026 (7 months)  
 **Affiliation:** Undergraduate Researcher, Medical AI Laboratory  
 **Focus:** Medical image segmentation, loss-function design, anatomical registration, and vascular structure analysis
 
 > This repository documents the research topics, experiments, technical challenges, and lessons from my undergraduate research experience. Implemented work and literature reviews are distinguished throughout.
 
-## Research Highlight — Atlas Registration
+## Research Highlight — Atlas Registration & 3D Visualization
 
 ![Circle of Willis atlas registration before and after — synthetic illustration](assets/registration-comparison.svg)
 
 I worked on 3D cerebrovascular skeletonization and attempted atlas-based registration. The key challenge was that spatial alignment did not ensure anatomical correspondence between patient-specific vascular branches. The image above is a **synthetic schematic**, not a recovered experimental result. [Registration visualization and local NIfTI QA script](registration/README.md).
+
+**[3D interactive viewer — source / download](registration/viewer/index.html)** · [How to run locally](registration/README.md#interactive-3d-viewer)
+
+The standalone browser viewer supports synchronized camera rotation, zoom, atlas/patient layer toggles, opacity controls and an illustrative alignment slider. It uses synthetic 3D geometry and requires no dependencies or patient data.
 
 ## Overview
 
@@ -102,9 +106,9 @@ Dermoscopy image + lesion mask
 
 ## Documentation
 
-- [`research-notes/`](research-notes/) — dated research questions, paper notes, experiments, and limitations (add source records when available).
+- [`research-notes/`](research-notes/) — research report: methods, documented results, and registration limitations.
 - [Full research manuscript (PDF)](Progressive_Boundary_Weighted_Loss_UNet_Skin_Lesion.pdf) — complete skin lesion segmentation manuscript.
-- [Research notes (Mar–Sep 2026)](research-notes/Research_Notes_2026_03-09.md) — reconstructed research timeline and evidence boundaries.
+- [Research notes (Mar–Sep 2026)](research-notes/Research_Notes_2026_03-09.md) — technical research report and timeline.
 
 > **Before publishing publicly:** Check permission to share the manuscript and any institutional materials; the PDF includes author/contact information. Confirm submission/publication status separately.
 
@@ -117,7 +121,7 @@ This README summarizes research notes and an existing manuscript. Some older dis
 ## 한국어 소개
 
 **가천대학교 소프트웨어학과 | 의료 AI 학부연구생**  
-**활동 기간:** 2026년 학부연구생 5개월
+**활동 기간:** 2026년 3월~9월 (7개월)
 
 의료영상 분할과 정합, 뇌혈관 구조 분석을 중심으로 논문 리뷰와 실험을 진행했습니다. 실제 수행한 작업과 논문에서 검토한 내용을 구분해 기록했습니다.
 
@@ -140,6 +144,8 @@ This README summarizes research notes and an existing manuscript. Some older dis
 - **논문 및 방법 검토:** TopCoW, MICCAI 관련 혈관 라벨링, Voreen 기반 Centerline Graph, 혈관 연결 오류와 Self-loop
 - **특징 분석 학습:** 중심선 반지름, 혈관 길이, 곡률, 굴곡도, 분기각 및 52개 동맥류 위치 클래스 매핑
 
+**3D 인터랙티브 뷰어:** [뷰어 소스 다운로드](registration/viewer/index.html) · [실행 안내](registration/README.md#interactive-3d-viewer)
+
 **정합 시각화:** [정합 전후 혈관 오버레이 및 NIfTI 비교 코드](registration/README.md) — 기준 Atlas와 이동 혈관의 공간적 차이, 정렬 후에도 남는 분기·연결 차이를 합성 예시로 표현했습니다. 당시 실험 영상은 확보되지 않아 실제 결과로 제시하지 않습니다.
 
 **배운 점:** 영상의 공간적 정렬과 해부학적으로 같은 혈관을 정확하게 대응시키는 것은 다르며, 혈관 분할 성능뿐 아니라 연결 구조의 타당성을 확인해야 한다는 점을 이해했습니다.
@@ -150,6 +156,6 @@ VoxelMorph의 Deformation Field와 Warping, Segmentation-assisted Registration�
 
 ### 연구 기록
 
-- [2026년 3~9월 연구 및 질문 기록](research-notes/Research_Notes_2026_03-09.md)
+- [2026년 3~9월 의료 AI 연구 보고서](research-notes/Research_Notes_2026_03-09.md)
 
 > 이 README는 현재 확보된 과거 기록과 연구 원고를 기준으로 작성했습니다. 확인되지 않은 MICCAI 대회 제출·수상 또는 논문 게재 실적은 주장하지 않습니다.
