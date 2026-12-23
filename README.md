@@ -14,7 +14,7 @@
 
 I worked on 3D cerebrovascular skeletonization and attempted atlas-based registration. The key challenge was that spatial alignment did not ensure anatomical correspondence between patient-specific vascular branches. The image above is a **synthetic schematic**, not a recovered experimental result. [Registration visualization and local NIfTI QA script](registration/README.md).
 
-**[3D interactive viewer — source / download](registration/viewer/index.html)** · [How to run locally](registration/README.md#interactive-3d-viewer)
+**[Launch 3D interactive viewer (GitHub Pages)](https://j0300526-cmyk.github.io/aimhi/)** · [HTML source / offline download](registration/viewer/index.html) · [How to run locally](registration/README.md#interactive-3d-viewer)
 
 The standalone browser viewer supports synchronized camera rotation, zoom, atlas/patient layer toggles, opacity controls and an illustrative alignment slider. It uses synthetic 3D geometry and requires no dependencies or patient data.
 
@@ -144,7 +144,7 @@ This README summarizes research notes and an existing manuscript. Some older dis
 - **논문 및 방법 검토:** TopCoW, MICCAI 관련 혈관 라벨링, Voreen 기반 Centerline Graph, 혈관 연결 오류와 Self-loop
 - **특징 분석 학습:** 중심선 반지름, 혈관 길이, 곡률, 굴곡도, 분기각 및 52개 동맥류 위치 클래스 매핑
 
-**3D 인터랙티브 뷰어:** [뷰어 소스 다운로드](registration/viewer/index.html) · [실행 안내](registration/README.md#interactive-3d-viewer)
+**3D 인터랙티브 뷰어:** [웹에서 실행 (GitHub Pages)](https://j0300526-cmyk.github.io/aimhi/) · [뷰어 소스 다운로드](registration/viewer/index.html) · [실행 안내](registration/README.md#interactive-3d-viewer)
 
 **정합 시각화:** [정합 전후 혈관 오버레이 및 NIfTI 비교 코드](registration/README.md) — 기준 Atlas와 이동 혈관의 공간적 차이, 정렬 후에도 남는 분기·연결 차이를 합성 예시로 표현했습니다. 당시 실험 영상은 확보되지 않아 실제 결과로 제시하지 않습니다.
 

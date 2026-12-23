@@ -6,6 +6,8 @@ The figure is a newly created **synthetic 2-D schematic**. It is not a patient i
 
 ## Interactive 3D viewer
 
+[Open the GitHub Pages viewer](https://j0300526-cmyk.github.io/aimhi/) (requires Pages publishing from `main` / `/docs` to be enabled).
+
 [Standalone HTML viewer](viewer/index.html) — download the raw HTML file and open it in a modern browser. GitHub's README does not execute interactive HTML/JavaScript.
 
 Alternatively, from a local clone:
