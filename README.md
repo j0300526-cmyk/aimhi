@@ -146,6 +146,8 @@ This README summarizes research notes and an existing manuscript. Some older dis
 
 **3D 인터랙티브 뷰어:** [웹에서 실행 (GitHub Pages)](https://j0300526-cmyk.github.io/aimhi/) · [뷰어 소스 다운로드](registration/viewer/index.html) · [실행 안내](registration/README.md#interactive-3d-viewer)
 
+**뷰어 사용법:** 왼쪽 정합 전과 오른쪽 정합 후를 비교합니다. Alignment 슬라이더로 예시 위치 보정 비율을 조절하고, 노란 원에 남는 혈관 분기·연결 차이를 확인할 수 있습니다. [한국어 조작 안내](registration/README.md#뷰어-사용법)
+
 **정합 시각화:** [정합 전후 혈관 오버레이 및 NIfTI 비교 코드](registration/README.md) — 기준 Atlas와 이동 혈관의 공간적 차이, 정렬 후에도 남는 분기·연결 차이를 합성 예시로 표현했습니다. 당시 실험 영상은 확보되지 않아 실제 결과로 제시하지 않습니다.
 
 **배운 점:** 영상의 공간적 정렬과 해부학적으로 같은 혈관을 정확하게 대응시키는 것은 다르며, 혈관 분할 성능뿐 아니라 연결 구조의 타당성을 확인해야 한다는 점을 이해했습니다.

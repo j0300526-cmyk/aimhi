@@ -18,6 +18,20 @@ python -m http.server 8000 --directory registration/viewer
 
 Open http://localhost:8000 in your browser. Both canvases use the same 3D camera; drag to rotate, scroll to zoom, or select a preset. Toggle atlas and patient layers, adjust opacity, and move the alignment slider to see an illustrative rigid correction. The underlying coordinates are synthetic and no registration algorithm is executed.
 
+### 뷰어 사용법
+
+| 기능 | 설명 |
+|---|---|
+| Atlas / Patient | 기준 혈관(파란색)과 비교 혈관(분홍색)의 표시 여부 |
+| Before / After | 정합 전과 위치 보정 후 비교 |
+| Alignment | 0–100% 예시 위치 보정 비율 (정합 정확도 아님) |
+| Mismatch | 분기 및 연결 구조 불일치 표시 |
+| View / Zoom | 관찰 방향 및 확대·축소 |
+| Patient opacity | 비교 혈관의 투명도 조절 |
+| Reset camera | 관찰 방향과 확대 배율 초기화 |
+
+마우스로 혈관을 드래그하면 정합 전후 화면이 함께 회전합니다. Alignment를 0%에서 100%로 움직인 뒤 노란 원의 분기 차이와 연결 누락을 관찰해 보세요. 위치 정렬과 해부학적 대응이 다른 문제라는 점을 확인할 수 있습니다. 합성 모델 시연이며 실제 환자 데이터나 과거 실험 결과가 아닙니다.
+
 ## Research context
 
 - 3-D cerebrovascular skeletonization and an attempted atlas-based alignment were performed during undergraduate research.
